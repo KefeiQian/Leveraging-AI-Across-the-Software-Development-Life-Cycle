@@ -1,7 +1,5 @@
 # Leveraging AI Across the Software Development Life Cycle (SDLC)
 
-**Author**: Kefei Qian
-
 ## Introduction
 
 Artificial Intelligence (AI) is transforming software development, offering tools that augment human capabilities at every stage of the lifecycle. By integrating AI into the SDLC, teams can accelerate delivery, improve quality, and reduce the cognitive load on developers.
